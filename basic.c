@@ -103,6 +103,56 @@ int main() {
     }
 
     return 0;
+
+
+
+
+
+#include <stdio.h>  // Header file for input/output functions
+
+// Function to demonstrate basics
+int main() {
+    // Variables and data types
+    int age = 25;           // Integer
+    float height = 5.9;     // Float
+    char grade = 'A';       // Character
+    char name[50] = "John"; // String (array of characters)
+
+    // Output
+    printf("Hello, World!\n");
+    printf("Name: %s\n", name);
+    printf("Age: %d\n", age);
+    printf("Height: %.1f feet\n", height);
+    printf("Grade: %c\n", grade);
+
+    // Input
+    printf("Enter your age: ");
+    scanf("%d", &age);
+    printf("You entered: %d\n", age);
+
+    // Control structures
+    if (age >= 18) {
+        printf("You are an adult.\n");
+    } else {
+        printf("You are a minor.\n");
+    }
+
+    // Loop
+    printf("Counting to 5: ");
+    for (int i = 1; i <= 5; i++) {
+        printf("%d ", i);
+    }
+    printf("\n");
+
+    return 0;  // End of program
+}
+
+
+
+
+
+
+    
 }
 
 
